@@ -16,5 +16,6 @@ This project integrates the **Open-Meteo Forecast API** (`https://api.open-meteo
 ## Local Setup Commands
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/weather-dashboard.git
-   cd weather-dashboard
+git clone https://github.com/Samirp7/weatherapp.git
+   cd weatherapp
+   
